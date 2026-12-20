@@ -1,0 +1,12 @@
+body { margin: 0; color: #faf8ff; background: #0c0b10; font-family: system-ui }
+main { min-height: 100svh; display: grid; align-content: center; align-items: center;
+  grid-template-columns: 1fr 1fr; padding-inline: 7vw; background: radial-gradient(circle at 75% 50%, #251b39, transparent 44%) }
+h1 { font-size: clamp(2.4rem, 8vw, 10rem); line-height: 1; letter-spacing: -.065em; margin: .35em 0 }
+em { color: #c7aff6; font-weight: 400; font-family: Georgia, serif }
+p:first-child { font: .78rem monospace; letter-spacing: .18em }
+p[lang=fa] { text-align: left; color: #d7c3ff; font-size: 1.4rem }
+svg { width: 100%; fill: none; stroke: #c7aff6; stroke-width: .55; stroke-opacity: .68 }
+ellipse { transform: rotate(var(--tilt)); animation: turn 6s ease-in-out infinite alternate }
+@keyframes turn { to { transform: rotate(calc(var(--tilt) + 60deg)) scaleY(.65) } }
+@media (max-width: 680px) { main { grid-template-columns: 1fr; padding-block: 2rem; box-sizing: border-box } h1 { font-size: 14vw } }
+@media (prefers-reduced-motion: reduce) { ellipse { animation: none } }
