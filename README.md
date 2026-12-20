@@ -7,6 +7,25 @@
 **Diyan Manouchehri** · Art direction, interface design and development  
 [Visit the studio](https://duoradesign.com/) · [Discuss a project](https://duoradesign.com/#contact)
 
+## My role · Diyan Manouchehri
+
+<a href="https://github.com/topics/html"><img src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" width="32" height="32" alt="html" title="html"></a> &nbsp; <a href="https://github.com/topics/css"><img src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png" width="32" height="32" alt="css" title="css"></a> &nbsp; <a href="https://github.com/topics/javascript"><img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="32" height="32" alt="javascript" title="javascript"></a> &nbsp; <a href="https://github.com/topics/php"><img src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png" width="32" height="32" alt="php" title="php"></a> &nbsp; <a href="https://github.com/topics/svg"><img src="https://raw.githubusercontent.com/github/explore/main/topics/svg/svg.png" width="32" height="32" alt="svg" title="svg"></a> &nbsp; <a href="https://github.com/topics/git"><img src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" width="32" height="32" alt="git" title="git"></a>
+
+I directed the studio’s visual identity and built the journey from the first animated headline to a project brief. I chose separate paths for clients looking for a website and those looking for an identity.
+
+| Area | My contribution |
+| --- | --- |
+| HTML & CSS | Designed responsive layouts, Persian service pages, RTL type and project case studies. |
+| JavaScript, Canvas & SVG | Choreographed the hero and scroll interactions. Used animation frames, resize and intersection observers, and reduced-motion preferences. |
+| PHP & JSON | Connected a FormData inquiry flow to server validation, email delivery and success or failure feedback. |
+| Search & delivery | Organized service pages and internal links, prepared the XML sitemap, robots rules, Apache configuration and cPanel release. |
+
+**Explore the code** · [Motion](motion.js) · [Layout](motion.css) · [PHP brief validator](brief.php)
+
+Run `php brief.php` with PHP 8 to see a synthetic inquiry. The example sends no email.
+
+<p dir="rtl">در دایورا مسیر معرفی خدمات و نمونه‌کارها را طراحی کردم و برای صفحات فارسی، حرکت‌های تعاملی، فرم تماس، سئوی فنی و انتشار سایت روی هاست کار کردم.</p>
+
 ## What should a visitor see first?
 
 A manufacturer comparing studios needs to see how I handle a real product. A founder looking for a logo wants to see how I make design decisions. I gave website projects and visual identities their own stories, with a direct route from each story to an inquiry.
@@ -22,7 +41,7 @@ A manufacturer comparing studios needs to see how I handle a real product. A fou
 
 ## Motion study
 
-Open [index.html](index.html) locally with [motion.css](motion.css) in the same folder. This standalone study demonstrates the studio’s line motif, responsive type and reduced-motion behavior. No dependencies or network requests.
+Open [index.html](index.html) with [motion.css](motion.css) and [motion.js](motion.js) beside it. This standalone study demonstrates the studio’s line motif, responsive type and reduced-motion behavior. No dependencies or network requests.
 
 [Website project](https://github.com/Diyanjrvs/pooya-sanat-maham) · [Identity project](https://github.com/Diyanjrvs/psm-brand-identity)
 
