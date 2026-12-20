@@ -1,5 +1,7 @@
 # DUORA Digital Studio
 
+[Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/duora-studio/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
+
 [![DUORA studio banner](https://raw.githubusercontent.com/Diyanjrvs/Diyanjrvs/main/assets/duora-studio.svg)](https://duoradesign.com/)
 
 **Diyan Manouchehri** · Art direction, interface design and development  
@@ -23,5 +25,17 @@ A manufacturer comparing studios needs to see how I handle a real product. A fou
 Open [index.html](index.html) locally with [motion.css](motion.css) in the same folder. This standalone study demonstrates the studio’s line motif, responsive type and reduced-motion behavior. No dependencies or network requests.
 
 [Website project](https://github.com/Diyanjrvs/pooya-sanat-maham) · [Identity project](https://github.com/Diyanjrvs/psm-brand-identity)
+
+## How the motion works
+
+The graphic has one SVG viewport and 42 ellipses. At each step the horizontal radius shrinks by one unit, the vertical radius grows by one and the initial angle advances three degrees. A negative delay introduces a phase difference. The browser animates transforms without a JavaScript loop running on every frame.
+
+| Constraint | Implementation | How to review |
+| --- | --- | --- |
+| The headline should stay readable | Two grid columns keep the SVG out of the text | Resize across 680 px and check the single-column layout |
+| Visitors may want a still frame | A native toggle sets `aria-pressed` and pauses the ellipses | Tab to **Pause motion**, press Space twice and inspect the state |
+| The device requests reduced motion | CSS disables the animation and hides the redundant control | Enable reduced motion before opening the page |
+
+**Scope** · This is an isolated study. The studio website includes project pages and a PHP inquiry endpoint. Neither client messages nor server configuration are part of this demo.
 
 <p dir="rtl">در دایورا طراحی رابط، تایپوگرافی فارسی، حرکت و توسعه وب را کنار هم آوردم تا بازدیدکننده از دیدن نمونه‌کار به گفت‌وگو درباره پروژه خودش برسد.</p>

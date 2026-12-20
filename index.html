@@ -9,6 +9,7 @@
     <p>DUORA  /  DIGITAL STUDIO</p>
     <h1>Identity<br>in <em>motion.</em></h1>
     <p dir="rtl" lang="fa">هویت بصری در حرکت</p>
+    <button type="button" aria-pressed="false">Pause motion</button>
   </div>
   <svg aria-hidden="true" viewBox="-200 -200 400 400"></svg>
 </main>
@@ -22,5 +23,11 @@
     ring.style.animationDelay = (-i / 12) + 's';
     art.append(ring);
   }
+  const pause = document.querySelector('button');
+  pause.onclick = () => {
+    const paused = pause.getAttribute('aria-pressed') !== 'true';
+    pause.setAttribute('aria-pressed', String(paused));
+    art.classList.toggle('paused', paused);
+  };
 </script>
 </html>
