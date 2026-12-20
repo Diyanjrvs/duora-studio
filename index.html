@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DUORA | Motion study</title>
+<link rel="stylesheet" href="motion.css">
+<main>
+  <div>
+    <p>DUORA  /  DIGITAL STUDIO</p>
+    <h1>Identity<br>in <em>motion.</em></h1>
+    <p dir="rtl" lang="fa">هویت بصری در حرکت</p>
+  </div>
+  <svg aria-hidden="true" viewBox="-200 -200 400 400"></svg>
+</main>
+<script>
+  const art = document.querySelector('svg');
+  for (let i = 0; i < 42; i++) {
+    const ring = document.createElementNS(art.namespaceURI, 'ellipse');
+    ring.setAttribute('rx', 165 - i);
+    ring.setAttribute('ry', 46 + i);
+    ring.style.setProperty('--tilt', (i * 3 - 60) + 'deg');
+    ring.style.animationDelay = (-i / 12) + 's';
+    art.append(ring);
+  }
+</script>
+</html>
