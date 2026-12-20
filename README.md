@@ -1,6 +1,6 @@
 # DUORA Digital Studio
 
-[Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/duora-studio/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
+**[Shape the wave ↗](https://diyanjrvs.github.io/duora-studio/#motion)** · [موج متحرک](https://diyanjrvs.github.io/duora-studio/#motion) · [Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/duora-studio/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
 
 [![DUORA studio banner](https://raw.githubusercontent.com/Diyanjrvs/Diyanjrvs/main/assets/duora-studio.svg)](https://duoradesign.com/)
 
@@ -58,3 +58,8 @@ The graphic has one SVG viewport and 42 ellipses. At each step the horizontal ra
 **Scope** · This is an isolated study. The studio website includes project pages and a PHP inquiry endpoint. Neither client messages nor server configuration are part of this demo.
 
 <p dir="rtl">در دایورا طراحی رابط، تایپوگرافی فارسی، حرکت و توسعه وب را کنار هم آوردم تا بازدیدکننده از دیدن نمونه‌کار به گفت‌وگو درباره پروژه خودش برسد.</p>
+
+
+## Interactive lab
+
+The [live gallery](https://diyanjrvs.github.io/duora-studio/) runs from [docs](docs) on GitHub Pages. Switch between motion, frame selection, quote preview and logo construction. All inputs stay in the current page. Open `docs/index.html` locally to try the same experience.
