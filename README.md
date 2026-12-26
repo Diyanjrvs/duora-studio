@@ -1,5 +1,7 @@
 # DUORA Digital Studio
 
+[![Example checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml/badge.svg)](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml) · [Run locally](#run-locally) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+
 **[Shape the wave ↗](https://diyanjrvs.github.io/duora-studio/#motion)** · [موج متحرک](https://diyanjrvs.github.io/duora-studio/#motion) · [Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/duora-studio/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
 
 [![DUORA studio banner](https://raw.githubusercontent.com/Diyanjrvs/Diyanjrvs/main/assets/duora-studio.svg)](https://duoradesign.com/)
@@ -24,7 +26,7 @@ I directed the studio’s visual identity and built the journey from the first a
 
 Run `php brief.php` with PHP 8 to see a synthetic inquiry. The example sends no email.
 
-<p dir="rtl">در دایورا مسیر معرفی خدمات و نمونه‌کارها را طراحی کردم و برای صفحات فارسی، حرکت‌های تعاملی، فرم تماس، سئوی فنی و انتشار سایت روی هاست کار کردم.</p>
+<p dir="rtl">در داورا مسیر معرفی خدمات و نمونه‌کارها را طراحی کردم و برای صفحات فارسی، حرکت‌های تعاملی، فرم تماس، سئوی فنی و انتشار سایت روی هاست کار کردم.</p>
 
 ## What should a visitor see first?
 
@@ -57,9 +59,21 @@ The graphic has one SVG viewport and 42 ellipses. At each step the horizontal ra
 
 **Scope** · This is an isolated study. The studio website includes project pages and a PHP inquiry endpoint. Neither client messages nor server configuration are part of this demo.
 
-<p dir="rtl">در دایورا طراحی رابط، تایپوگرافی فارسی، حرکت و توسعه وب را کنار هم آوردم تا بازدیدکننده از دیدن نمونه‌کار به گفت‌وگو درباره پروژه خودش برسد.</p>
+<p dir="rtl">در داورا طراحی رابط، تایپوگرافی فارسی، حرکت و توسعه وب را کنار هم آوردم تا بازدیدکننده از دیدن نمونه‌کار به گفت‌وگو درباره پروژه خودش برسد.</p>
 
 
 ## Interactive lab
 
 The [live gallery](https://diyanjrvs.github.io/duora-studio/) runs from [docs](docs) on GitHub Pages. Switch between motion, frame selection, quote preview and logo construction. All inputs stay in the current page. Open `docs/index.html` locally to try the same experience.
+
+## Run locally
+
+From a clean checkout, use Node.js 22 and PHP 8.2+. The commands use the standard libraries and sample inputs.
+
+```sh
+node --check motion.js
+php -l brief.php
+php brief.php
+```
+
+**Manual check** · Pause the animation and resume it. The rings should keep their positions and the pause button should change its pressed state.
