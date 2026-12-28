@@ -1,6 +1,6 @@
 # DUORA Digital Studio
 
-[![Example checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml/badge.svg)](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml) · [Run locally](#run-locally) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
+[![Example checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml/badge.svg)](https://github.com/Diyanjrvs/duora-studio/actions/workflows/checks.yml) [![Performance and accessibility](https://github.com/Diyanjrvs/duora-studio/actions/workflows/browser.yml/badge.svg?branch=main)](https://github.com/Diyanjrvs/duora-studio/actions/workflows/browser.yml) · [Run locally](#run-locally) · [Changes](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
 
 **[Shape the wave ↗](https://diyanjrvs.github.io/duora-studio/#motion)** · [موج متحرک](https://diyanjrvs.github.io/duora-studio/#motion) · [Project board](https://github.com/users/Diyanjrvs/projects/1) · [Implementation notes](https://github.com/Diyanjrvs/duora-studio/issues/1) · [Diyan Manouchehri](https://github.com/Diyanjrvs)
 
@@ -77,3 +77,21 @@ php brief.php
 ```
 
 **Manual check** · Pause the animation and resume it. The rings should keep their positions and the pause button should change its pressed state.
+
+### Browser checks
+
+Run from the repository root with Node.js 22 and Chrome installed. Set `CHROME_BIN` to your browser executable if needed.
+
+```sh
+npm install --ignore-scripts --no-save --no-package-lock playwright-core@1.56.1
+CHROME_BIN="$(command -v google-chrome)" node tests/browser.cjs
+```
+
+[Browser checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/browser.yml) open both local examples at 375 and 1440 CSS pixels. The motion study must pause and resume from the keyboard, show keyboard focus and respect reduced motion. The lab checks keyboard navigation across four sections in English and Persian, reading direction and the initial reduced-motion state.
+
+| Local page | Initial files | Uncompressed bytes | First contentful paint |
+| --- | ---: | ---: | ---: |
+| Motion study | ≤ 4 | ≤ 8 KiB | < 2.5 s |
+| Interactive lab | ≤ 10 | ≤ 100 KiB | < 2.5 s |
+
+The log reports each measurement. These checks cover local rendering and selected accessibility behaviors. Production network performance and screen reader behavior need separate testing.
