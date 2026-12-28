@@ -12,14 +12,16 @@ async function check(browser, width, lab) {
   const errors = [];
   page.on('pageerror', e => errors.push(e.message));
   page.on('requestfailed', r => errors.push(r.url()));
+  // Chrome can omit file: subresources from Resource Timing.
+  const files = new Set();
+  page.on('request', request => files.add(request.url()));
   const entry = pathToFileURL(lab ? 'docs/index.html' : 'index.html');
   await page.goto(entry.href);
   await page.waitForFunction(() => performance.getEntriesByName('first-contentful-paint').length);
-  const { paint, resources } = await page.evaluate(() => ({
-    paint: performance.getEntriesByName('first-contentful-paint')[0].startTime,
-    resources: performance.getEntriesByType('resource').map(r => r.name)
-  }));
-  const files = new Set([entry.href, ...resources]);
+  const paint = await page.evaluate(() => performance.getEntriesByName('first-contentful-paint')[0].startTime);
+  for (const asset of lab ? ['lab.css', 'lab.js', 'rules.js', 'duora.svg', 'mark.png'] : ['motion.css', 'motion.js']) {
+    assert.ok(files.has(new URL(asset, entry).href), 'Missing request for ' + asset);
+  }
   const bytes = [...files].reduce((sum, url) => sum + statSync(new URL(url)).size, 0);
   console.log(entry.pathname.split('/').slice(-2).join('/'), width, bytes, 'bytes', files.size, 'files', Math.round(paint), 'ms FCP');
   assert.ok(files.size <= (lab ? 10 : 4), 'Too many initial files');
