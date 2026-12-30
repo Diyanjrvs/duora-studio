@@ -9,6 +9,12 @@
 **Diyan Manouchehri** · Art direction, interface design and development  
 [Visit the studio](https://duoradesign.com/) · [Discuss a project](https://duoradesign.com/#contact)
 
+## VELORA · Furniture store
+
+**[Open the original storefront ↗](https://dariush7869.github.io/velora-store/)**　·　[Source code](https://github.com/dariush7869/velora-store)　·　By [Dariush Manouchehri](https://github.com/dariush7869)
+
+Compare up to three pieces, preview different finishes and arrange furniture to scale in Room Studio before adding it to a demo shopping bag.
+
 ## DUORA Editions · Arc chair
 
 [Configure a chair](https://diyanjrvs.github.io/duora-studio/editions.html#piece) · [Browse oak samples](https://diyanjrvs.github.io/duora-studio/editions.html#materials) · [Manage demo orders](https://diyanjrvs.github.io/duora-studio/editions.html#orders) · [Source](docs/editions.html)
