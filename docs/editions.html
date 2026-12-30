@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FORM 01 · DUORA Editions</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1340px;padding:0 5%;font:16px/1.5 system-ui;background:#f8f7f3;color:#242520}header,footer,.line,nav{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header,footer{padding:24px 0}header{border-bottom:1px solid #ccc9bf}footer{border-top:1px solid #ccc9bf;margin-top:48px}a{color:inherit;text-underline-offset:4px}small,footer,nav{font:12px/1.6 monospace;letter-spacing:.07em}nav{gap:20px}nav a{text-decoration:none;padding:8px 0}nav a[aria-current]{border-bottom:2px solid}main{margin-top:42px}.grid{display:grid;grid-template-columns:1.55fr 1fr;gap:6%;align-items:center}figure{margin:0;background:#e8e5de;border-radius:4px;padding:5%;color:#514e45}svg{display:block;width:100%}h1{font:normal clamp(48px,6vw,90px)/1 Georgia;letter-spacing:-.06em;margin:20px 0}h2{font:normal 30px Georgia}p{color:#5a584f;max-width:56ch}button,input,select{font:inherit;color:inherit;padding:12px;border:1px solid #bbb9ae;border-radius:4px;background:transparent;max-width:100%}button{cursor:pointer}button:hover{border-color:#222}button[aria-pressed=true]{border:2px solid;padding:11px}button.primary{background:#242520;color:white;width:100%;margin-top:22px;padding:16px}button:disabled{opacity:.55;cursor:default}.chip{display:inline-block;width:17px;height:17px;border-radius:50%;vertical-align:middle;margin-right:6px}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px;margin:26px 0}article{padding:22px;background:#eeece5;border-radius:6px}.sample{height:110px;border-radius:4px;background-image:repeating-linear-gradient(86deg,#fff1 0 1px,transparent 2px 6px,#0001 7px 8px,transparent 9px 13px)}.order{padding:16px 0;border-bottom:1px solid #d5d3cb}#swatches{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}b{font-weight:550}output{font-size:23px}#notice{color:#486033} @media(max-width:780px){.grid{grid-template-columns:1fr;gap:25px}main{margin-top:20px}nav{gap:12px}header{padding:12px 0}figure svg{max-height:340px}}
+</style>
+<header><a href="./"><img src="duora.svg" width="116" alt="DUORA Lab"></a><nav><a href="#piece">01 Piece</a><a href="#materials">02 Materials</a><a href="#orders">03 Orders</a></nav></header>
+<main>
+<section id="piece"><div class="grid">
+<figure><div class="line"><small>EDITION N° 01</small><small>OAK / STEEL</small></div>
+<svg viewBox="0 0 560 460" role="img" aria-label="Perspective view of a curved timber lounge chair with a tubular steel frame">
+<defs>
+<linearGradient id="wood" x2="1" y2=".38"><stop stop-color="#fff" stop-opacity=".33"/><stop offset=".48" stop-opacity=".07"/><stop offset="1" stop-opacity=".38"/></linearGradient>
+<linearGradient id="steel"><stop stop-color="#171819"/><stop offset=".5" stop-color="#696962"/><stop offset="1" stop-color="#1b1b19"/></linearGradient>
+<radialGradient id="fade"><stop stop-opacity=".26"/><stop offset="1" stop-opacity="0"/></radialGradient>
+<pattern id="grain" width="29" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(-13)"><path d="M1 0Q8 60 1 120M12 0Q5 60 12 120M21 0Q27 60 21 120" stroke="#351c08" opacity=".14" fill="none"/></pattern>
+<path id="back" d="M113 78 Q111 60 133 55 L314 22 Q339 19 345 43 L376 143 Q380 162 356 167 L174 203 Q148 207 143 185Z"/>
+<path id="seat" d="M161 228 Q147 220 171 215 L346 179 Q364 175 382 185 L476 234 Q497 250 470 258 L279 309 Q265 313 246 304Z"/>
+</defs>
+<ellipse cx="288" cy="384" rx="268" ry="62" fill="url(#fade)"/>
+<g fill="none" stroke="url(#steel)" stroke-width="12" stroke-linecap="round"><path d="M129 366L186 229 144 88M327 324L356 192 320 66M451 366L432 240M246 285L435 237"/></g>
+<g id="timber" fill="#ad6941"><use href="#back" transform="translate(-6 5)" style="filter:brightness(.58)"/><use href="#back"/><use href="#back" fill="url(#wood)"/><use href="#back" fill="url(#grain)"/>
+<use href="#seat" y="12" style="filter:brightness(.55)"/><use href="#seat"/><use href="#seat" fill="url(#wood)"/><use href="#seat" fill="url(#grain)"/></g>
+<path d="M281 421L264 319Q263 307 248 299L171 253Q159 247 157 230L143 168" fill="none" stroke="url(#steel)" stroke-width="12" stroke-linecap="round"/>
+</svg><div class="line"><small>W 58 × D 64 × H 77 CM</small><small id="finish"></small></div></figure>
+<div><small>DUORA / FURNITURE STUDY</small><h1>Arc chair</h1><p>A curved oak shell rests on a slender steel frame. Choose a finish to see how the grain catches the light.</p>
+<a href="#materials">Compare finishes ↗</a><div id="swatches"></div>
+<div class="line"><label>Qty <select id="qty"></select></label><output id="total" for="qty"></output></div>
+<button class="primary" id="add">Place demo order →</button><p><small>Demo only · No payment or shipment. Refresh to reset.</small></p></div></div></section>
+<section id="materials" hidden><small>02 / SAMPLE LIBRARY</small><h1>Oak finishes</h1><p>Compare the price per chair, surface treatment and remaining stock.</p><input id="search" type="search" aria-label="Search finishes" placeholder="Search by finish or treatment"><div class="cards" id="samples"></div></section>
+<section id="orders" hidden><small>03 / OPERATIONS</small><h1>Order desk</h1><p id="notice" role="status"></p><div id="stats" class="cards"></div><div class="line"><label>Show <select id="filter"><option>All</option><option>Queued</option><option>Packed</option><option>Dispatched</option></select></label><button id="csv">Export visible orders ↓</button></div><div id="rows"></div><p><a href="#piece">← Configure another chair</a></p></section>
+</main><footer><a href="https://duoradesign.com/">DUORA DESIGN ↗</a><span>CONCEPT / SAMPLE DATA</span><a href="https://github.com/Diyanjrvs/duora-studio">Project notes ↗</a></footer>
+<script>
+const $=id=>document.getElementById(id), money=n=>'$'+n.toLocaleString('en-US');
+const woods=[['Honey','#b77342',460,12,'Natural oil'],['Smoke','#684331',525,7,'Smoked oak'],['Ink','#393936',510,5,'Black stain']];
+const stages=['Queued','Packed','Dispatched'],orders=[[1,2,2],[0,3,1],[2,1,0]];
+let selected=0;
+function stock(i){return woods[i][3]-orders.reduce((sum,[w,q])=>sum+(w===i?q:0),0)}
+function price(){ $('total').textContent=money(woods[selected][2]*Number($('qty').value)) }
+function piece(){
+ const [name,color]=woods[selected],n=stock(selected);
+ $('timber').setAttribute('fill',color);$('finish').textContent=name.toUpperCase();
+ $('swatches').innerHTML=woods.map(([w,c],i)=>'<button data-wood="'+i+'" aria-pressed="'+(i===selected)+'"><span class="chip" style="background:'+c+'"></span>'+w+'</button>').join('');
+ $('qty').innerHTML=Array.from({length:n},(_,i)=>'<option>'+(i+1)+'</option>').join('');
+ $('qty').disabled=$('add').disabled=!n;$('add').textContent=n?'Place demo order →':'Sold out';price()
+}
+function samples(){
+ const q=$('search').value.toLowerCase().trim();
+ $('samples').innerHTML=woods.map(([name,color,p,,type],i)=>(name+' '+type).toLowerCase().includes(q)?'<article><div class="sample" style="background-color:'+color+'"></div><h2>'+name+'</h2><p>'+type+' · '+stock(i)+' left</p><button data-wood="'+i+'">Preview '+money(p)+' →</button></article>':'').join('')||'No matching finishes.'
+}
+function visible(){return orders.map(([i,n,s],k)=>[101+k,woods[i][0],n,n*woods[i][2],stages[s]]).filter(r=>$('filter').value==='All'||r[4]===$('filter').value).reverse()}
+function desk(){
+ const list=visible();
+ $('stats').innerHTML=[['Order value',money(list.reduce((t,r)=>t+r[3],0))],['Chairs ordered',list.reduce((t,r)=>t+r[2],0)],['Available across all finishes',woods.reduce((t,_,i)=>t+stock(i),0)]].map(([l,v])=>'<article>'+l+'<h2>'+v+'</h2></article>').join('');
+ $('rows').innerHTML=list.map(([id,w,n,p,s])=>'<div class="line order"><b>#'+id+' · '+w+' × '+n+'</b><span>'+money(p)+'</span><span>'+s+'</span>'+(s==='Dispatched'?'✓':'<button data-next="'+(id-101)+'">'+(s==='Queued'?'Pack':'Dispatch')+' #'+id+'</button>')+'</div>').join('')||'No orders in this stage.';
+ $('csv').disabled=!list.length
+}
+function route(){
+ const id=['orders','materials'].includes(location.hash.slice(1))?location.hash.slice(1):'piece';
+ document.querySelectorAll('section').forEach(el=>el.hidden=el.id!==id);
+ document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+id?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+ ({piece,materials:samples,orders:desk})[id]();window.scrollTo(0,0)
+}
+document.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.wood!==undefined){selected=+b.dataset.wood;if(location.hash==='#materials')location.hash='piece';else{piece();$('swatches').children[selected].focus()}}
+ if(b.dataset.next!==undefined){const k=+b.dataset.next;orders[k][2]++;$('notice').textContent='Order #'+(101+k)+' · '+stages[orders[k][2]];$('filter').value='All';desk()}
+});
+$('add').onclick=()=>{const n=+$('qty').value;if(!n||n>stock(selected))return;orders.push([selected,n,0]);$('filter').value='All';$('notice').textContent='Demo order #'+(100+orders.length)+' added to the queue.';location.hash='orders'};
+$('csv').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['Order,Finish,Quantity,USD,Stage',...visible().map(r=>r.join(','))].join('\r\n')],{type:'text/csv'}));a.download='duora-orders.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('search').oninput=samples;$('filter').onchange=desk;$('qty').onchange=price;window.onhashchange=route;route();
+</script></html>
