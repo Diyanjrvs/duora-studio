@@ -9,6 +9,16 @@
 **Diyan Manouchehri** · Art direction, interface design and development  
 [Visit the studio](https://duoradesign.com/) · [Discuss a project](https://duoradesign.com/#contact)
 
+## DUORA Editions · Arc chair
+
+[Configure a chair](https://diyanjrvs.github.io/duora-studio/editions.html#piece) · [Browse oak samples](https://diyanjrvs.github.io/duora-studio/editions.html#materials) · [Manage demo orders](https://diyanjrvs.github.io/duora-studio/editions.html#orders) · [Source](docs/editions.html)
+
+A shopper and a workshop need different views of the same order. Choose a finish and quantity, then watch the available stock change when the order reaches the desk. Pack the order, dispatch it and export the filtered list as CSV.
+
+**Try it.** Order two Honey chairs. The total is $920 and stock drops from nine to seven. Dispatch the order and filter by Dispatched to check the export. Reload to restore the three sample orders. All pricing and inventory are illustrative. No data leaves the page.
+
+This independent DUORA implementation connects three ideas explored in [Dariush Manouchehri’s](https://github.com/dariush7869) portfolio — [VELORA](https://dariush7869.github.io/velora-store/), [Material Index](https://dariush7869.github.io/material-index/) and [Forge Operations](https://dariush7869.github.io/forge-operations/).
+
 ## My role · Diyan Manouchehri
 
 <a href="https://github.com/topics/html"><img src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png" width="32" height="32" alt="html" title="html"></a> &nbsp; <a href="https://github.com/topics/css"><img src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png" width="32" height="32" alt="css" title="css"></a> &nbsp; <a href="https://github.com/topics/javascript"><img src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png" width="32" height="32" alt="javascript" title="javascript"></a> &nbsp; <a href="https://github.com/topics/php"><img src="https://raw.githubusercontent.com/github/explore/main/topics/php/php.png" width="32" height="32" alt="php" title="php"></a> &nbsp; <a href="https://github.com/topics/svg"><img src="https://raw.githubusercontent.com/github/explore/main/topics/svg/svg.png" width="32" height="32" alt="svg" title="svg"></a> &nbsp; <a href="https://github.com/topics/git"><img src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png" width="32" height="32" alt="git" title="git"></a>
