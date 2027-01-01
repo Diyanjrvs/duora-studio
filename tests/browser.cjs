@@ -48,7 +48,26 @@ async function check(browser, width, lab) {
         assert.equal(await page.locator('nav [aria-current="page"]').getAttribute('href'), '#' + id);
         await layout();
         if (id === 'motion') {
-          assert.equal(await page.locator('#pause').innerText(), locale === 'fa' ? 'پخش' : 'Play');
+          const toggle = page.locator('#pause');
+          const play = locale === 'fa' ? 'پخش' : 'Play';
+          // Compare rendered frames so a correct button label cannot mask moving artwork.
+          const motionChanged = () => page.locator('#motion canvas').evaluate(async canvas => {
+            const frame = () => new Promise(resolve => requestAnimationFrame(resolve));
+            await frame();
+            const before = canvas.toDataURL();
+            await frame();
+            await frame();
+            return before !== canvas.toDataURL();
+          });
+          assert.equal(await toggle.innerText(), play);
+          assert.equal(await motionChanged(), false, 'Motion started despite reduced motion');
+          await toggle.focus();
+          await page.keyboard.press('Enter');
+          assert.equal(await toggle.innerText(), locale === 'fa' ? 'توقف' : 'Pause');
+          assert.equal(await motionChanged(), true, 'Play did not animate the canvas');
+          await page.keyboard.press('Space');
+          assert.equal(await toggle.innerText(), play);
+          assert.equal(await motionChanged(), false, 'Canvas kept moving after Pause');
         }
       }
     }
