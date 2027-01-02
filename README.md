@@ -23,6 +23,8 @@ A shopper and a workshop need different views of the same order. Choose a finish
 
 **Try it.** Order two Honey chairs. The total is $920 and stock drops from nine to seven. Dispatch the order and filter by Dispatched to check the export. Reload to restore the three sample orders. All pricing and inventory are illustrative. No data leaves the page.
 
+**Reading the order desk** · The stage filter changes the order rows, order value, chair count and CSV export. The available stock figure subtracts all orders from the starting inventory across all finishes, including orders already dispatched. After ordering two Honey chairs from a fresh page, the desk should show **16 chairs available** across Honey (7), Smoke (5) and Ink (4). Switching the filter should leave that figure unchanged.
+
 This independent DUORA implementation connects three ideas explored in [Dariush Manouchehri’s](https://github.com/dariush7869) portfolio — [VELORA](https://dariush7869.github.io/velora-store/), [Material Index](https://dariush7869.github.io/material-index/) and [Forge Operations](https://dariush7869.github.io/forge-operations/).
 
 ## My role · Diyan Manouchehri
@@ -103,7 +105,7 @@ npm install --ignore-scripts --no-save --no-package-lock playwright-core@1.56.1
 CHROME_BIN="$(command -v google-chrome)" node tests/browser.cjs
 ```
 
-[Browser checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/browser.yml) open both local examples at 375 and 1440 CSS pixels. The motion study must pause and resume from the keyboard, show keyboard focus and respect reduced motion. The lab checks keyboard navigation across four sections in English and Persian, reading direction and the initial reduced-motion state.
+[Browser checks](https://github.com/Diyanjrvs/duora-studio/actions/workflows/browser.yml) open both local examples at 375 and 1440 CSS pixels. The motion study must pause and resume from the keyboard, show keyboard focus and respect reduced motion. The [lab test](tests/browser.cjs) checks keyboard navigation across four sections in English and Persian and verifies reading direction. With reduced motion enabled, it compares canvas frames at three points. The image must start still, change after Enter activates Play and stay still after Space activates Pause. This also catches a button that changes its label while the animation keeps running.
 
 | Local page | Initial files | Uncompressed bytes | First contentful paint |
 | --- | ---: | ---: | ---: |
